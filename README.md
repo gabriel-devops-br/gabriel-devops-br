@@ -15,39 +15,5 @@ Gosto de aprender na prática, desenvolver projetos e transformar conhecimento e
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
-
-### 💻 Projetos em destaque
-
-- **SecurePipeline:** estudos de DevSecOps, análise de vulnerabilidades e segurança em pipelines.
-- **IoT Cloud AI:** arquitetura de IoT em nuvem com processamento de eventos e inteligência artificial.
-- **Pipeline IoT:** pipeline de eventos com Docker, PostgreSQL e RabbitMQ.
-- **LinuxWatch:** monitoramento de recursos Linux com Python, Flask e PostgreSQL.
-
-Confira meus projetos no [GitHub](https://github.com/gabriel-devops-br).
-
----
-
-### 🎓 Formação e desenvolvimento
-
-- Pós-graduação em DevOps (em andamento).
-- Tecnólogo em Redes de Computadores.
-- Técnico em Informática para Internet.
-- Estudos em Cloud Computing, AWS, Linux e automação.
-
----
-
-### 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-redes/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabriel-devops-br)
-
-[![Instagram](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://https://www.instagram.com/gabriel_devops_it/)
-
----
-
-⭐ Sempre aprendendo, praticando e evoluindo na tecnologia!
-
