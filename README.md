@@ -1,4 +1,4 @@
-# Olá, eu sou Gabriel Marques Santos! 👨‍💻
+# Olá, eu sou Gabriel MS! 👨‍💻
 
 ### Infraestrutura | Cloud Computing | DevOps
 
@@ -15,8 +15,6 @@ Gosto de aprender na prática, desenvolver projetos e transformar conhecimento e
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
@@ -46,6 +44,8 @@ Confira meus projetos no [GitHub](https://github.com/gabriel-devops-br).
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-redes/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabriel-devops-br)
+
+[![Instagram](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://https://www.instagram.com/gabriel_devops_it/)
 
 ---
 
