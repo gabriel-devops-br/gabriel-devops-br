@@ -1,4 +1,5 @@
-# <div align="center">Olá, eu sou Gabriel MS! 👨‍💻</div>
+
+# <div align="center">Olá, mundo! </div>
 
 <div align="center">
 
@@ -7,8 +8,6 @@
 Sou profissional de TI, com experiência em suporte técnico, infraestrutura e redes.
 
 Atualmente, estou cursando pós-graduação em DevOps e aprofundando meus conhecimentos em Cloud Computing, automação, segurança e infraestrutura como código.
-
-Acredito que o aprendizado acontece principalmente na prática. Por isso, desenvolvo projetos, exploro novas tecnologias e busco transformar conhecimento em soluções reais.
 
 <br>
 
@@ -32,12 +31,6 @@ Acredito que o aprendizado acontece principalmente na prática. Por isso, desenv
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-
-<br>
-
-<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
 
 <br><br>
 
